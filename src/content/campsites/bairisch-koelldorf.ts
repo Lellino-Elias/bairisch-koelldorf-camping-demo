@@ -44,7 +44,7 @@ const bairischKoelldorf: CampsiteConfig = {
     {
       title: "Café & Rezeption am Platz",
       text: "Direkt am Campingplatz sorgen das Café-Restaurant und unser Team Herbert und Kerstin für kurze Wege und persönliche Betreuung.",
-      image: { src: `${IMG}/gallery-bac62f7c9a.webp`, alt: "Rezeption und Café-Restaurant am Campingplatz Bairisch Kölldorf" },
+      image: { src: `${IMG}/amenity-547b68ffe5.webp`, alt: "Campingrestaurant Café Manu am Campingplatz Bairisch Kölldorf" },
     },
   ],
 
