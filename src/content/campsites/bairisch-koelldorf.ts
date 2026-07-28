@@ -33,7 +33,7 @@ const bairischKoelldorf: CampsiteConfig = {
   pillars: [
     {
       title: "Überdachter Pool mit Schiebedach",
-      text: "Unser überdachter Pool lädt von April bis Oktober zum Baden, ganz gleich wie das Wetter ist.",
+      text: "Unser überdachter Pool lädt bei jedem Wetter zum Baden — die Überdachung lässt sich an Sonnentagen aufschieben.",
       image: { src: `${IMG}/amenity-7e8079ef5d.webp`, alt: "Überdachter Swimmingpool des Campingplatzes Bairisch Kölldorf" },
     },
     {
@@ -44,7 +44,7 @@ const bairischKoelldorf: CampsiteConfig = {
     {
       title: "Café & Rezeption am Platz",
       text: "Direkt am Campingplatz sorgen das Café-Restaurant und unser Team Herbert und Kerstin für kurze Wege und persönliche Betreuung.",
-      image: { src: `${IMG}/amenity-547b68ffe5.webp`, alt: "Campingrestaurant Café Manu am Campingplatz Bairisch Kölldorf" },
+      image: { src: `${IMG}/gallery-bac62f7c9a.webp`, alt: "Außenansicht des Café-Restaurants und Rezeptionsgebäudes am Campingplatz Bairisch Kölldorf" },
     },
   ],
 
@@ -81,7 +81,7 @@ const bairischKoelldorf: CampsiteConfig = {
       {
         title: "95 parzellierte Stellplätze",
         text: "Von 90 bis 100 m² groß, jeder mit Wasser-, Abwasser- und Stromanschluss — für Wohnwagen, Wohnmobil, Campingbus und Zelt.",
-        image: { src: `${IMG}/gallery-1b825e2772.webp`, alt: "Platzplan des Campingplatzes Bairisch Kölldorf mit 95 Stellplätzen" },
+        image: { src: `${IMG}/gallery-72e056fd76.webp`, alt: "Beleuchtete Stellplätze mit Wohnwagen am Campingplatz Bairisch Kölldorf in der Abenddämmerung" },
       },
       {
         title: "Pool & Sonnenterrasse",
@@ -124,7 +124,6 @@ const bairischKoelldorf: CampsiteConfig = {
       { src: `${IMG}/gallery-ad998bca6a.webp`, alt: "Gepflegte Außenanlage mit Sanitärgebäude am Campingplatz" },
       { src: `${IMG}/gallery-0a72c05cda.webp`, alt: "Sanitärraum mit Waschkabinen am Campingplatz Bairisch Kölldorf" },
       { src: `${IMG}/gallery-ebe684317d.webp`, alt: "Barrierefreies Bad mit Haltegriffen am Campingplatz" },
-      { src: `${IMG}/gallery-72e056fd76.webp`, alt: "Beleuchtete Stellplätze mit Wohnwagen am Campingplatz Bairisch Kölldorf bei Abenddämmerung" },
     ],
   },
 
@@ -138,7 +137,7 @@ const bairischKoelldorf: CampsiteConfig = {
       "Richtpreise Hauptsaison 2026: Standgebühr inkl. 2 Personen — zzgl. € 2 Nächtigungsabgabe je Person/Nacht (bar) und Strom € 0,80/kWh. Hund € 2,50/Nacht.",
     highlight: {
       title: "Ganzjährig geöffnet",
-      text: "Camping zu jeder Jahreszeit — der überdachte Pool wartet von April bis Oktober.",
+      text: "Camping zu jeder Jahreszeit — mit überdachtem Pool direkt am Platz.",
     },
     categories: [
       { id: "stellplatz", label: "Stellplatz (Caravan/Wohnmobil)", perNight: 28, perExtraGuest: 9 },
