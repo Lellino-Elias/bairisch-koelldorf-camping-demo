@@ -37,9 +37,9 @@ const bairischKoelldorf: CampsiteConfig = {
       image: { src: `${IMG}/amenity-7e8079ef5d.webp`, alt: "Überdachter Swimmingpool des Campingplatzes Bairisch Kölldorf" },
     },
     {
-      title: "Sanitär nach ADAC-Maßstab",
-      text: "Einzelwaschkabinen, Familienbäder und ein Behindertenbad — das Sanitärgebäude ist vom ADAC mit vier Sternen für Ausstattung und Sauberkeit bewertet.",
-      image: { src: `${IMG}/gallery-cf524eedd4.webp`, alt: "Modernes Sanitärgebäude mit Waschkabinen am Campingplatz" },
+      title: "Ganzjährig geöffnet — Winter wie Sommer",
+      text: "Unser Campingplatz hat keine Saison: Du kannst hier zu jeder Jahreszeit campen — vom sommerlichen Poolgenuss bis zur stillen Winterrast im steirischen Vulkanland.",
+      image: { src: `${IMG}/gallery-ad998bca6a.webp`, alt: "Gepflegte Außenanlage des Campingplatzes Bairisch Kölldorf — ganzjährig geöffnet" },
     },
     {
       title: "Café & Rezeption am Platz",
@@ -61,7 +61,7 @@ const bairischKoelldorf: CampsiteConfig = {
     heading: "Darauf ist im Thermenland Verlass",
     headingEmphasis: "Thermenland",
     intro:
-      "Familiär geführt seit dem Jahr 2000, vom ADAC als Superplatz und von Beyond Camping als Liebling 2024 ausgezeichnet — und das ganze Jahr für dich geöffnet, mitten im Kurort Bad Gleichenberg.",
+      "Familiär geführt seit dem Jahr 2000, vom ADAC als Superplatz und von Beyond Camping als Liebling 2024 ausgezeichnet — und das ganze Jahr für dich geöffnet, nahe dem Kurort Bad Gleichenberg.",
   },
 
   awards: [
@@ -88,11 +88,6 @@ const bairischKoelldorf: CampsiteConfig = {
         text: "Rund um den überdachten Pool laden Sonnenterrasse, Liegestühle und eine Tischtennisplatte zum Verweilen ein.",
         image: { src: `${IMG}/gallery-c9e54fc487.webp`, alt: "Sonnenterrasse am überdachten Pool des Campingplatzes" },
       },
-      {
-        title: "Warmwasser inklusive",
-        text: "In den Einzelkabinen duschst du mit kostenlosem Kalt- und Warmwasser — modern gefliest und nur ein paar Schritte vom Stellplatz entfernt.",
-        image: { src: `${IMG}/gallery-9b771e02ca.webp`, alt: "Geflieste Dusche im Sanitärgebäude des Campingplatzes" },
-      },
     ],
   },
 
@@ -118,10 +113,10 @@ const bairischKoelldorf: CampsiteConfig = {
     heading: "Eindrücke vom Thermenland-Platz",
     headingEmphasis: "Thermenland-Platz",
     intro:
-      "Von der gepflegten Anlage über die Sanitärräume bis zum barrierefreien Bad — ein paar Blicke auf unseren Campingplatz im Vulkanland.",
+      "Von den Sanitärkabinen bis zum barrierefreien Bad — Einblicke in die Einrichtungen unseres Campingplatzes im Vulkanland.",
     tag: "Ganzjährig geöffnet",
     images: [
-      { src: `${IMG}/gallery-ad998bca6a.webp`, alt: "Gepflegte Außenanlage mit Sanitärgebäude am Campingplatz" },
+      { src: `${IMG}/gallery-cf524eedd4.webp`, alt: "Sanitärkabinen mit Waschbecken im Sanitärgebäude des Campingplatzes Bairisch Kölldorf" },
       { src: `${IMG}/gallery-0a72c05cda.webp`, alt: "Sanitärraum mit Waschkabinen am Campingplatz Bairisch Kölldorf" },
       { src: `${IMG}/gallery-ebe684317d.webp`, alt: "Barrierefreies Bad mit Haltegriffen am Campingplatz" },
     ],
